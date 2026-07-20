@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <div class="app">
+            <header class="header">
+                <div class="header-left">
+                    <button class="nav-button"></button>
+                </div>
+                <div class="header-center">
+                    <h1 class="main-title">Weather App</h1>
+                </div>
+                <div class="header-right">
+                    <input 
+                        class="search-input" 
+                        type="text" 
+                        placeholder="Search..."
+                    >
+                    <button class="profile-button"></button>
+                    <button class="settings-button"></button>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="card current-weather">
+                    <div class="card-header">
+                        <svg class="card-icon"></svg>
+                        <h2 class="card-title">
+                            Current Weather
+                        </h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-subtitle">    
+                            The weather is ...
+                        </p>
+                        <div class="chart-container">  
+                            <canvas class="temp-chart"></canvas>
+                        </div>
+                        <p class="card-text">   
+                            The temperature throughout the day ...
+                        </p>
+                    </div>
+                </section>
+                <section class="card past-weather">
+                    <div class="card-header">
+                        <svg class="card-icon"></svg>
+                        <h2 class="card-title">
+                            Past Weather
+                        </h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-subtitle">    
+                            The weather was ...
+                        </p>
+                        <div class="chart-container">  
+                            <canvas class="temp-chart"></canvas>
+                        </div>
+                        <p class="card-text">   
+                            The temperature throughout that day ...
+                        </p>
+                    </div>
+                </section>
+                <section class="card expected-weather">
+                    <div class="card-header">
+                        <svg class="card-icon"></svg>
+                        <h2 class="card-title">
+                            Expected Weather
+                        </h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-subtitle">    
+                            The weather was ...
+                        </p>
+                        <div class="chart-container">  
+                            <canvas class="temp-chart"></canvas>
+                        </div>
+                        <p class="card-text">   
+                            The temperature throughout that day ...
+                        </p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>
